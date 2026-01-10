@@ -82,3 +82,15 @@ The notebook uses a simple linear regression task as a pedagogical example—fit
 
 This notebook shows how PyTorch modules streamline the same 5-step training loop. It introduces `nn.Module` and `nn.Linear`, demonstrates activations (ReLU), normalization and dropout layers, and pairs a loss function with `torch.optim` to condense forward, backward, and parameter updates into a few clear lines. It is a light follow-along of the [PyTorch tutorial](https://www.youtube.com/watch?v=GaLL7ZeXsWk) and builds directly on the concepts from the first notebook.
 
+### 03_fully_connected_network.ipynb
+
+This notebook demonstrates building a fully connected neural network on real-world tabular data. We use NYC taxi fare prediction as a practical case study, combining categorical and continuous features through embeddings—a technique that learns meaningful vector representations of categorical values.
+
+**Key topics covered:**
+- **Feature engineering**: Extracting meaningful features from raw data (distance from GPS coordinates, time-based features)
+- **Outlier handling**: Data-driven trimming to remove extreme values and stabilize training
+- **Embeddings**: Transforming categorical features into learned vector representations
+- **Network architecture**: Multi-layer networks with batch normalization and dropout for regularization
+- **Early stopping**: Monitoring convergence to prevent unnecessary computation
+
+The notebook demonstrates training on the full dataset and provides evaluation metrics and visualizations. It sets the stage for mini-batch training with DataLoaders in the next notebook.
