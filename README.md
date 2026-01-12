@@ -94,3 +94,16 @@ This notebook demonstrates building a fully connected neural network on real-wor
 - **Early stopping**: Monitoring convergence to prevent unnecessary computation
 
 The notebook demonstrates training on the full dataset and provides evaluation metrics and visualizations. It sets the stage for mini-batch training with DataLoaders in the next notebook.
+
+### 04_convolutional_neural_networks.ipynb
+
+This notebook introduces convolutional neural networks (CNNs) and demonstrates their advantages over fully connected networks (FCNs/ANNs) for image classification, using the MNIST handwritten digit dataset as a case study.
+
+**Key topics covered:**
+- **CNN architecture:** Building a simple CNN with convolutional, pooling, and fully connected layers in PyTorch
+- **Parameter efficiency:** How CNNs use local filters and weight sharing to drastically reduce the number of trainable parameters compared to FCNs
+- **Spatial feature extraction:** Leveraging the 2D structure of images to learn hierarchical features (edges, shapes, digits)
+- **Training and evaluation:** Training both an FCN and a CNN on MNIST, plotting loss and accuracy, and comparing their performance
+- **Practical comparison:** Side-by-side analysis of parameter counts and final test accuracy for FCN vs CNN
+
+The notebook walks through the full workflow: data loading, model definition, training loops, and final evaluation. It highlights why CNNs are the preferred choice for image tasks—achieving higher accuracy with fewer parameters and better generalization. The summary at the end distills the main lessons and practical advice for choosing architectures in computer vision projects.
